@@ -1,0 +1,38 @@
+Privacy Policy for [QR Studio Pro]
+Last updated: [December 24, 2025]
+
+This Privacy Policy describes how [Your Name or Company Name] ("we", "us", or "our") handles information when you use the [QR Studio Pro] desktop application (the "Service").
+
+We are committed to protecting your privacy. Because our application functions as a local, offline tool, we do not collect, store, or transmit your personal data to any external servers.
+
+1. Information Collection and Use
+Local Processing
+All data processing required to generate QR codes happens locally on your device. When you enter text, URLs, WiFi credentials, or contact information (vCards) into the application, this data is processed immediately by your computer's processor to create the QR code image. This data is never transmitted to us or any third-party servers.
+
+Local Data Storage (History)
+The application includes a "History" feature that saves a log of the QR codes you have generated. This data is stored in a local SQLite database file located solely on your device's hard drive. You have full control over this data and can delete the application or clear the data at any time. We do not have access to this database.
+
+Background Images
+If you use the "Upload Image" feature to add a background to your QR code, the application accesses the image file from your local storage strictly for the purpose of overlaying the QR code. The image is not uploaded to the cloud.
+
+2. Permissions
+The application may request the following permissions on your Windows device:
+
+File System Access: To save the generated QR code images (PNG) to your chosen location and to read image files you select for backgrounds.
+
+3. Third-Party Data Sharing
+Since we do not collect any user data, we do not sell, trade, or otherwise transfer your Personally Identifiable Information to outside parties.
+
+4. Internet Access
+The application is designed to function offline. It does not require an internet connection to generate QR codes or Barcodes.
+
+5. Security
+We prioritize the security of your data. Since all sensitive input (such as WiFi passwords) remains on your local machine and is not transmitted over the internet, the risk of interception by external parties via our application is non-existent.
+
+6. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+7. Contact Us
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+
+Email: hamed.yosefi@gmail.com
